@@ -3,6 +3,10 @@
 A Vectrex game: a unicorn racing up a curving rainbow road, viewed
 the way Web Wars views its web. Built with VectreC (CMOC), tested in VIDE.
 
+
+https://github.com/user-attachments/assets/720c9927-a65e-479f-a347-0e7274002893
+
+
 <p align="center">
   <img src="images/rainbow_run_pic1.png" width="30%" alt="Rainbow Run screenshot 1">
   <img src="images/rainbow_run_pic2.png" width="30%" alt="Rainbow Run screenshot 2">
